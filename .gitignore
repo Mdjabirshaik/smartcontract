@@ -1,0 +1,14 @@
+node_modules
+.env
+coverage
+coverage.json
+typechain
+typechain-types
+
+# Hardhat files
+cache
+cache_forge
+cache_hardhat
+artifacts
+out/
+typers
